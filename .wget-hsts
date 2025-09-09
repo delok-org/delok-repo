@@ -1,0 +1,5 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+ticketmaster.com	0	0	1756735641	300
+www.ticketmaster.com	0	0	1756735643	300
